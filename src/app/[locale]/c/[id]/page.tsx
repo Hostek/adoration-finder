@@ -5,7 +5,6 @@ import {
     ArrowLeft,
     ExternalLink,
     Flag,
-    Github,
     MapPin,
     Navigation,
     ShieldCheck,
@@ -22,6 +21,7 @@ import {
     getLocalizedText,
 } from "@/lib/domain/format"
 import { getDirectionsUrl } from "@/lib/domain/geo"
+import { GithubIcon } from "@/components/icons/GithubIcon"
 
 export async function generateStaticParams() {
     const churches = await getAllChurchesIndex()
@@ -214,7 +214,10 @@ export default async function ChurchDetailPage({
                         rel="noopener noreferrer"
                         className="inline-flex h-10 items-center justify-center gap-2 rounded-xl px-3 text-xs text-zinc-400 transition-colors hover:text-zinc-200"
                     >
-                        <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                        <GithubIcon
+                            className="h-3.5 w-3.5"
+                            aria-hidden="true"
+                        />
                         <span>{t("editOnGithub")}</span>
                     </a>
                 </div>
