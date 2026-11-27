@@ -45,10 +45,39 @@ export async function generateMetadata({
     if (!entry) return {}
 
     const common = await getTranslations({ locale, namespace: "common" })
+    const { church } = entry
+
+    const title = `${church.name} – ${church.city} | ${common("appName")}`
+    const description = `${church.name}, ${church.address}`
+    const ogImage = `/api/og?${new URLSearchParams({
+        title: church.name,
+        subtitle: church.address,
+        badge: `${common("appName")} · ${church.city}`,
+    }).toString()}`
 
     return {
-        title: `${entry.church.name} – ${entry.church.city} | ${common("appName")}`,
-        description: `${entry.church.name}, ${entry.church.address}`,
+        title,
+        description,
+        alternates: {
+            canonical: `/${locale}/c/${id}`,
+            languages: {
+                pl: `/pl/c/${id}`,
+                en: `/en/c/${id}`,
+            },
+        },
+        openGraph: {
+            type: "website",
+            title,
+            description,
+            url: `/${locale}/c/${id}`,
+            images: [{ url: ogImage, width: 1200, height: 630 }],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title,
+            description,
+            images: [ogImage],
+        },
     }
 }
 
