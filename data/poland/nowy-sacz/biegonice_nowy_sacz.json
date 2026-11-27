@@ -1,0 +1,107 @@
+{
+    "id": "biegonice_nowy_sacz",
+    "name": "Kościół św. Wawrzyńca w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Biegonicka 8, 33-300 Nowy Sącz",
+    "website": "https://www.parafiabiegonice.pl/",
+    "coordinates": {
+        "lat": 49.58018243697341,
+        "lng": 20.66931001760011
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "only_lent"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "only_lent"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "only_lent"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "only_lent"
+                    ]
+                },
+                {
+                    "start": "18:30",
+                    "end": "24:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "only_lent"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "only_lent"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "id": "bernardyni_lublin",
+    "name": "Parafia św. Alberta Chmielowskiego w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Willowa 15, 20-819 Lublin",
+    "website": "http://www.lublin.bernardyni.pl/",
+    "coordinates": {
+        "lat": 51.26486531767209,
+        "lng": 22.52417915313367
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

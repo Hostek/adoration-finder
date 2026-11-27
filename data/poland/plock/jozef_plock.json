@@ -1,0 +1,22 @@
+{
+    "id": "jozef_plock",
+    "name": "Kościół Rzymskokatolicki św. Józefa",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Górna 1, 09-400 Płock",
+    "website": "https://jozefplock.pl/",
+    "coordinates": {
+        "lat": 52.53502428136997,
+        "lng": 19.717127700131872
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

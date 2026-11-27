@@ -1,0 +1,22 @@
+{
+    "id": "ciechomice_plock",
+    "name": "Kościół Rzymskokatolicki Św. Maksymiliana Kolbego",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Ciechomicka 17, 09-401 Płock",
+    "website": "https://www.parafia-ciechomice.pl/",
+    "coordinates": {
+        "lat": 52.50180168542377,
+        "lng": 19.682123856656606
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

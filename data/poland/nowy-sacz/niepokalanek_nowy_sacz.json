@@ -1,0 +1,22 @@
+{
+    "id": "niepokalanek_nowy_sacz",
+    "name": "\"Biały klasztor\". Kaplica Sióstr Niepokalanek w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Księcia Poniatowskiego 7, 33-300 Nowy Sącz",
+    "website": null,
+    "coordinates": {
+        "lat": 49.61465470837848,
+        "lng": 20.713325221002297
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,89 @@
+{
+    "id": "antoni_lublin",
+    "name": "Parafia św. Antoniego Padewskiego w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Kasztanowa 1, 20-400 Lublin",
+    "website": "http://antoni.lublin.pl/",
+    "coordinates": {
+        "lat": 51.260808301634654,
+        "lng": 22.591931366625023
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

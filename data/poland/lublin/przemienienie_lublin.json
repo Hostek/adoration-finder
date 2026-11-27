@@ -1,0 +1,22 @@
+{
+    "id": "przemienienie_lublin",
+    "name": "Parafia Rzymskokatolicka pw. Przemienienia Pańskiego w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Nadbystrzycka 40, 20-618 Lublin",
+    "website": "https://przemienienie.kuria.lublin.pl/",
+    "coordinates": {
+        "lat": 51.23614103556298,
+        "lng": 22.54776215247511
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

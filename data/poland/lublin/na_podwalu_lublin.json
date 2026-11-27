@@ -1,0 +1,22 @@
+{
+    "id": "na_podwalu_lublin",
+    "name": "Kościół św. Wojciecha w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Podwale 15, 20-400 Lublin",
+    "website": "http://www.kosciol.napodwalu.pl/",
+    "coordinates": {
+        "lat": 51.249667826939024,
+        "lng": 22.57035308341036
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

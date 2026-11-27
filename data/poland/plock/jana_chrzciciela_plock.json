@@ -1,0 +1,45 @@
+{
+    "id": "jana_chrzciciela_plock",
+    "name": "Kościół Rzymskokatolicki św. Jana Chrzciciela",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Antoniego Juliana Nowowiejskiego 2, 09-400 Płock",
+    "website": "http://parafiajanchrzcicielplock.pl/",
+    "coordinates": {
+        "lat": 52.54833235156272,
+        "lng": 19.68543711363876
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

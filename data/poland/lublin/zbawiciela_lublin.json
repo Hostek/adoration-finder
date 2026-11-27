@@ -1,0 +1,22 @@
+{
+    "id": "zbawiciela_lublin",
+    "name": "Kościół Rzymskokatolicki Pw. Najświętszego Zbawiciela",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Walecznych 8, 20-127 Lublin",
+    "website": "http://archidiecezjalubelska.pl/parafia/?id=104199",
+    "coordinates": {
+        "lat": 51.261037806811984,
+        "lng": 22.578940783754373
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

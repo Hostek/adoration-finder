@@ -1,0 +1,22 @@
+{
+    "id": "duch_plock",
+    "name": "Kościół Rzymskokatolicki Ducha Świętego",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Adama Asnyka 2, 09-400 Płock",
+    "website": "http://wduchu.pl/",
+    "coordinates": {
+        "lat": 52.560060666741556,
+        "lng": 19.66757248935954
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

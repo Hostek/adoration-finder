@@ -1,0 +1,22 @@
+{
+    "id": "garnizonowy_lublin",
+    "name": "Kościół Garnizonowy pw. Niepokalanego Poczęcia NMP w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "aleje Racławickie 20, 20-037 Lublin",
+    "website": "http://garnizonowy.pl/",
+    "coordinates": {
+        "lat": 51.248567264947354,
+        "lng": 22.541608355640633
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

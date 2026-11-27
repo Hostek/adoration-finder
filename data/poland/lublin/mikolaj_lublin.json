@@ -1,0 +1,22 @@
+{
+    "id": "mikolaj_lublin",
+    "name": "Kościół Rzymskokatolicki pw. św. Mikołaja Biskupa w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Słowikowskiego 1, 20-400 Lublin",
+    "website": "http://parafiamikolaj.pl/",
+    "coordinates": {
+        "lat": 51.25360444195458,
+        "lng": 22.57206814386835
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

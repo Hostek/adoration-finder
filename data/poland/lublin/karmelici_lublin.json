@@ -1,0 +1,89 @@
+{
+    "id": "karmelici_lublin",
+    "name": "Kościół św. Eliasza Proroka w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Mieczysława Biernackiego 9a, 20-089 Lublin",
+    "website": "http://www.lublin.karmelici.pl/",
+    "coordinates": {
+        "lat": 51.25552808509823,
+        "lng": 22.567407639031515
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:55",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:55",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:55",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:55",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:55",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:55",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

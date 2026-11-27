@@ -1,0 +1,100 @@
+{
+    "id": "duch_lublin",
+    "name": "Kościół Świętego Ducha w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Krakowskie Przedmieście 1, 20-002 Lublin",
+    "website": "http://duch.lublin.pl/",
+    "coordinates": {
+        "lat": 51.24764342243663,
+        "lng": 22.56504115236254
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "21:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

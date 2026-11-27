@@ -1,0 +1,100 @@
+{
+    "id": "krzyz_lublin",
+    "name": "Parafia Rzymskokatolicka pw. Świętego Krzyża w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Pogodna 7, 20-337 Lublin",
+    "website": "http://krzyz.kuria.lublin.pl/",
+    "coordinates": {
+        "lat": 51.234174449505026,
+        "lng": 22.592522095524256
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

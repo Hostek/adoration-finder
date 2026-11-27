@@ -1,0 +1,51 @@
+{
+    "id": "fara_plock",
+    "name": "Kościół Rzymskokatolicki św. Bartłomieja Apostoła",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Kazimierza Wielkiego 1, 09-400 Płock",
+    "website": "http://naszafara.pl/",
+    "coordinates": {
+        "lat": 52.545129459609605,
+        "lng": 19.68373753362956
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                },
+                {
+                    "start": "19:00",
+                    "end": "22:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "10:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

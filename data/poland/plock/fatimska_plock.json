@@ -1,0 +1,67 @@
+{
+    "id": "fatimska_plock",
+    "name": "Parafia Rzymskokatolicka Matki Bożej Fatimskiej",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Tadeusza Gierzyńskiego 29, 09-407 Płock",
+    "website": "https://fatimska-plock.pl/",
+    "coordinates": {
+        "lat": 52.54327249333617,
+        "lng": 19.725839514990255
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "13:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "id": "karmelici_bosi_lublin",
+    "name": "Kościół karmelitów bosych św. Józefa Oblubieńca NMP",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Świętoduska 14, 20-082 Lublin",
+    "website": "https://karmel.lublin.pl/",
+    "coordinates": {
+        "lat": 51.249346799141975,
+        "lng": 22.565175775913378
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,45 @@
+{
+    "id": "jadwiga_plock",
+    "name": "Kościół Rzymskokatolicki św. Jadwigi Królowej",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Szymona Kossobudzkiego 10, 09-400 Płock",
+    "website": "https://www.facebook.com/jadwigaplock/?locale=pl_PL",
+    "coordinates": {
+        "lat": 52.55890386476545,
+        "lng": 19.688237468045415
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

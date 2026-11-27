@@ -1,0 +1,22 @@
+{
+    "id": "sanktuarium_sw_rity_nowy_sacz",
+    "name": "Sanktuarium św. Rity - Kościół MB Niepokalanej w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Królowej Jadwigi 44, 33-300 Nowy Sącz",
+    "website": "https://niepokalana.com.pl/",
+    "coordinates": {
+        "lat": 49.616242902023394,
+        "lng": 20.715315417676752
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

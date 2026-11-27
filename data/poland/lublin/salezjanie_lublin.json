@@ -1,0 +1,22 @@
+{
+    "id": "salezjanie_lublin",
+    "name": "Parafia Rzymskokatolicka pw. Matki Bożej Wspomożenia Wiernych w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Kalinowszczyzna 3, 20-129 Lublin",
+    "website": "https://salezjanie.lublin.pl/",
+    "coordinates": {
+        "lat": 51.253185361567816,
+        "lng": 22.57788689942716
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,22 @@
+{
+    "id": "stary_cmentarz_nowy_sacz",
+    "name": "Kościół Rzymskokatolicki na Starym Cmentarzu w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "33-300 Nowy Sącz, ul. Jagiellońska 82",
+    "website": null,
+    "coordinates": {
+        "lat": 49.61581903272918,
+        "lng": 20.695679591028874
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

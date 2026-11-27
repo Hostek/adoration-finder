@@ -1,0 +1,100 @@
+{
+    "id": "kapucyni_lublin",
+    "name": "Kościół Rzymskokatolicki pw. św. Piotra i Pawła w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Krakowskie Przedmieście 44, 20-002 Lublin",
+    "website": "http://www.kapucyni-lublin.pl/",
+    "coordinates": {
+        "lat": 51.24779276688412,
+        "lng": 22.56079063934706
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "06:30",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "06:30",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "06:30",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "06:30",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "06:30",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "06:30",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "18:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

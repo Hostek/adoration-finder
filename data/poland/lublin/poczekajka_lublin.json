@@ -1,0 +1,100 @@
+{
+    "id": "poczekajka_lublin",
+    "name": "Parafia Niepokalanego Serca Maryi i św. Franciszka w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "al. Kraśnicka 76, 20-400 Lublin",
+    "website": "http://poczekajka.pl/",
+    "coordinates": {
+        "lat": 51.241170458938356,
+        "lng": 22.50687128926008
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "07:10",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

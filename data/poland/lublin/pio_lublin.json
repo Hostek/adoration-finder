@@ -1,0 +1,22 @@
+{
+    "id": "pio_lublin",
+    "name": "Parafia Rzymskokatolicka św. Ojca Pio w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Rudnik 39, 20-258 Lublin",
+    "website": "http://pio.lublin.pl/",
+    "coordinates": {
+        "lat": 51.283696928886776,
+        "lng": 22.59599748751524
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

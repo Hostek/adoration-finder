@@ -1,0 +1,22 @@
+{
+    "id": "jozafat_lublin",
+    "name": "Cerkiew greckokatolicka pw. Św. Jozafata w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Zielona 3, 20-400 Lublin",
+    "website": "https://grekat.pl/",
+    "coordinates": {
+        "lat": 51.2483583069184,
+        "lng": 22.563709468477366
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

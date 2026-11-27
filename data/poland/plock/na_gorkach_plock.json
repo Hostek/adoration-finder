@@ -1,0 +1,88 @@
+{
+    "id": "na_gorkach_plock",
+    "name": "Kościół Rzymskokatolicki św. Dominika w Płocku",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Tadeusza Kościuszki 16, 09-402 Płock",
+    "website": "https://www.plock.klaretyni.pl/",
+    "coordinates": {
+        "lat": 52.54046540550652,
+        "lng": 19.692299093749728
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "exclude_holidays"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "exclude_holidays"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "exclude_holidays"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "exclude_holidays"
+                    ]
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [
+                        "exclude_holidays"
+                    ]
+                }
+            ]
+        }
+    ]
+}

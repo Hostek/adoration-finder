@@ -1,0 +1,125 @@
+{
+    "id": "marianie_lublin",
+    "name": "Kościół Niepokalanego Poczęcia NMP w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Bazylianówka 85, 20-144 Lublin",
+    "website": "http://www.lublin.marianie.pl/",
+    "coordinates": {
+        "lat": 51.26945092731477,
+        "lng": 22.578295870349475
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Stanisława",
+                        "en": "Adoration in the Chapel of St. Stanislaus"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Stanisława",
+                        "en": "Adoration in the Chapel of St. Stanislaus"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Stanisława",
+                        "en": "Adoration in the Chapel of St. Stanislaus"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Stanisława",
+                        "en": "Adoration in the Chapel of St. Stanislaus"
+                    }
+                },
+                {
+                    "start": "18:30",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Stanisława",
+                        "en": "Adoration in the Chapel of St. Stanislaus"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Stanisława",
+                        "en": "Adoration in the Chapel of St. Stanislaus"
+                    }
+                },
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

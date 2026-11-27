@@ -1,0 +1,22 @@
+{
+    "id": "szpital_lublin",
+    "name": "Kaplica pw. NMP Uzdrowienia Chorych w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Doktora Kazimierza Jaczewskiego 8, 20-400 Lublin",
+    "website": "https://www.usk4.lublin.pl/pl/dla-pacjenta/pobyt-w-szpitalu?highlight=WyJrYXBsaWNhIl0=#article1373-sliders16",
+    "coordinates": {
+        "lat": 51.2588442945771,
+        "lng": 22.564383948291702
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,22 @@
+{
+    "id": "mbr_lublin",
+    "name": "Parafia Matki Bożej Różańcowej w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Bursztynowa 20, 20-576 Lublin",
+    "website": "https://www.parafia-mbr.lublin.pl/",
+    "coordinates": {
+        "lat": 51.22313229597118,
+        "lng": 22.51673574545922
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

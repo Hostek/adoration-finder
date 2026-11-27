@@ -1,0 +1,34 @@
+{
+    "id": "juda_lublin",
+    "name": "Kościół Rzymskokatolicki pw. św. Judy Tadeusza w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Abramowicka 2, 20-442 Lublin",
+    "website": "https://judalublin.pl/",
+    "coordinates": {
+        "lat": 51.20427195912877,
+        "lng": 22.586876713524568
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

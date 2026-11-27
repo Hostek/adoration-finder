@@ -1,0 +1,45 @@
+{
+    "id": "urszula_lublin",
+    "name": "Parafia Rzymskokatolicka pw. św. Urszuli Ledóchowskiej",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Roztocze 1, 20-722 Lublin",
+    "website": "http://swietaurszula.lublin.pl/",
+    "coordinates": {
+        "lat": 51.23399750280811,
+        "lng": 22.489075468476557
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "19:30",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "16:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

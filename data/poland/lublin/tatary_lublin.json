@@ -1,0 +1,73 @@
+{
+    "id": "tatary_lublin",
+    "name": "Parafia Matki Bożej Królowej Polski w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Gospodarcza 7, 20-213 Lublin",
+    "website": "http://parafiatatary.pl/",
+    "coordinates": {
+        "lat": 51.244950869923834,
+        "lng": 22.600816073767856
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "16:30",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:15",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "24:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "06:45",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                },
+                {
+                    "start": "07:15",
+                    "end": "09:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

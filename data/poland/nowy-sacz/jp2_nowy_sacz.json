@@ -1,0 +1,34 @@
+{
+    "id": "jp2_nowy_sacz",
+    "name": "Parafia pw. św. Jana Pawła II w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Ul. Totus Tuus 1, 33-300 Nowy Sącz",
+    "website": "https://jp2nowysacz.pl/",
+    "coordinates": {
+        "lat": 49.63100505597664,
+        "lng": 20.71494009997385
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

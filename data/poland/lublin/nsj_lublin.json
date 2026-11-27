@@ -1,0 +1,146 @@
+{
+    "id": "nsj_lublin",
+    "name": "Parafia Najświętszego Serca Jezusowego w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Władysława Kunickiego 130, 20-430 Lublin",
+    "website": "http://nsj.diecezja.lublin.pl/",
+    "coordinates": {
+        "lat": 51.22053540651723,
+        "lng": 22.578339812408927
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                },
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                },
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                },
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy św. Antoniego",
+                        "en": "Adoration in St. Anthony's Chapel"
+                    }
+                }
+            ]
+        }
+    ]
+}

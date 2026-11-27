@@ -1,0 +1,78 @@
+{
+    "id": "jp2_lublin",
+    "name": "Parafia św. Jana Pawła II w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Biskupa Mariana Fulmana 9, 20-492 Lublin",
+    "website": "http://www.jp2.lublin.pl/",
+    "coordinates": {
+        "lat": 51.20219739589619,
+        "lng": 22.546510099268954
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:40",
+                    "end": "20:00",
+                    "recurrence": "first_of_month",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w Kaplicy bł. ks. Jerzego Popiełuszki",
+                        "en": "Adoration in the Chapel of Blessed Fr. Jerzy Popiełuszko"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "08:30",
+                    "recurrence": "first_of_month",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w Kaplicy bł. ks. Jerzego Popiełuszki",
+                        "en": "Adoration in the Chapel of Blessed Fr. Jerzy Popiełuszko"
+                    }
+                },
+                {
+                    "start": "19:00",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w Kaplicy bł. ks. Jerzego Popiełuszki",
+                        "en": "Adoration in the Chapel of Blessed Fr. Jerzy Popiełuszko"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "12:00",
+                    "recurrence": "second_of_month",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w Kaplicy bł. ks. Jerzego Popiełuszki",
+                        "en": "Adoration in the Chapel of Blessed Fr. Jerzy Popiełuszko"
+                    }
+                }
+            ]
+        }
+    ]
+}

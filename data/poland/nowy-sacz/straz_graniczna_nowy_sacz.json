@@ -1,0 +1,22 @@
+{
+    "id": "straz_graniczna_nowy_sacz",
+    "name": "Parafia Straży Granicznej Miłosierdzia Bożego w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "1 Pułku Strzelców Podhalańskich 3, 33-300 Nowy Sącz",
+    "website": "https://www.karpacki.strazgraniczna.pl/ko/komenda/parafia-strazy-granicznej/19350,Parafia-Strazy-Granicznej-pw-Milosierdzia-Bozego-AKTUALNOSCI.html",
+    "coordinates": {
+        "lat": 49.611664919581166,
+        "lng": 20.69668208785355
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,34 @@
+{
+    "id": "wojciech_lublin",
+    "name": "Kościół Rzymskokatolicki pw. św. Wojciecha Biskupa i Męczennika w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Kaczeńcowa 7, 20-543 Lublin",
+    "website": "http://wojciech.diecezja.lublin.pl/",
+    "coordinates": {
+        "lat": 51.23005994423699,
+        "lng": 22.503544769927423
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

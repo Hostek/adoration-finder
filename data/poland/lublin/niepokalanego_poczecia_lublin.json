@@ -1,0 +1,22 @@
+{
+    "id": "niepokalanego_poczecia_lublin",
+    "name": "Kościół Niepokalanego Poczęcia NMP w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Stanisława Staszica 16A, 20-081 Lublin",
+    "website": "http://www.staszica16a.pl/",
+    "coordinates": {
+        "lat": 51.25053722713504,
+        "lng": 22.562907615969234
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

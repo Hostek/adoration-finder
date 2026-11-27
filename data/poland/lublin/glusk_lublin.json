@@ -1,0 +1,56 @@
+{
+    "id": "glusk_lublin",
+    "name": "Parafia św. Jakuba Apostoła w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Głuska 145, 20-380 Lublin",
+    "website": "https://glusk.diecezja.lublin.pl/",
+    "coordinates": {
+        "lat": 51.195188307349845,
+        "lng": 22.595392446905635
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

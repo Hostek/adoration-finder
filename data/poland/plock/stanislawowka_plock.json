@@ -1,0 +1,112 @@
+{
+    "id": "stanislawowka_plock",
+    "name": "Kościół Rzymskokatolicki św. Stanisława Kostki",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Aleja Stanisława Jachowicza 4, 09-402 Płock",
+    "website": "https://stanislawowka.pl/",
+    "coordinates": {
+        "lat": 52.54812959281279,
+        "lng": 19.70590663082094
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                },
+                {
+                    "start": "21:00",
+                    "end": "24:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "06:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                },
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

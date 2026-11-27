@@ -1,0 +1,22 @@
+{
+    "id": "kapliczka_cmentarna_plock",
+    "name": "Kaplica pw. Najświętszego Serca Pana Jezusa",
+    "city": "Płock",
+    "country": "PL",
+    "address": "aleja Floriana Kobylińskiego 26, 09-400 Płock",
+    "website": "https://naszafara.pl/msze-sw-i-nabozenstwa",
+    "coordinates": {
+        "lat": 52.55265062260883,
+        "lng": 19.680876246165482
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

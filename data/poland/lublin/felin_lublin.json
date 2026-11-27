@@ -1,0 +1,22 @@
+{
+    "id": "felin_lublin",
+    "name": "Parafia Rzymskokatolicka Trójcy Przenajświętszej w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Władysława Jagiełły 7, 20-281 Lublin",
+    "website": "http://felin.diecezja.lublin.pl/",
+    "coordinates": {
+        "lat": 51.22020561584792,
+        "lng": 22.632656453530778
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

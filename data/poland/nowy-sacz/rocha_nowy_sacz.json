@@ -1,0 +1,34 @@
+{
+    "id": "rocha_nowy_sacz",
+    "name": "Kościół św. Trójcy w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Bohaterów Orła Białego 40A, 33-300 Nowy Sącz",
+    "website": "https://parafiarocha.diecezjatarnow.pl/",
+    "coordinates": {
+        "lat": 49.592143083761144,
+        "lng": 20.689502435978213
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

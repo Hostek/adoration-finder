@@ -1,0 +1,22 @@
+{
+    "id": "goral_lublin",
+    "name": "Kościół Rzymskokatolicki pw. bł. Biskupa Władysława Gorala",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Księdza Jerzego Popiełuszki 28b, 20-052 Lublin",
+    "website": "http://goral.diecezja.lublin.pl/",
+    "coordinates": {
+        "lat": 51.253871207529826,
+        "lng": 22.534015268477592
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

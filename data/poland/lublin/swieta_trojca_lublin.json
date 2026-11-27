@@ -1,0 +1,34 @@
+{
+    "id": "swieta_trojca_lublin",
+    "name": "Parafia rzymskokatolicka Trójcy Świętej",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Nałęczowska 94, 20-831 Lublin",
+    "website": "http://trojca.eu/",
+    "coordinates": {
+        "lat": 51.25516468557854,
+        "lng": 22.491720233270815
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

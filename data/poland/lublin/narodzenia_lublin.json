@@ -1,0 +1,22 @@
+{
+    "id": "narodzenia_lublin",
+    "name": "Cerkiew Greckokatolicka Narodzenia Najświętszej Maryi Panny w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "al. Warszawska, 20-400 Lublin",
+    "website": "https://grekat.pl/",
+    "coordinates": {
+        "lat": 51.25959443948031,
+        "lng": 22.51051181352457
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

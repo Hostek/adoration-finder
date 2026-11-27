@@ -1,0 +1,22 @@
+{
+    "id": "kul_lublin",
+    "name": "Kościół akademicki pw. Świętego Krzyża Katolickiego Uniwersytetu Lubelskiego",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Idziego Radziszewskiego 7, 20-036 Lublin",
+    "website": "http://www.kul.pl/da/",
+    "coordinates": {
+        "lat": 51.24715809368757,
+        "lng": 22.544389408952068
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

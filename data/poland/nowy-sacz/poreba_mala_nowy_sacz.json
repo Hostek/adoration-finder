@@ -1,0 +1,34 @@
+{
+    "id": "poreba_mala_nowy_sacz",
+    "name": "Parafia św. Jana Chrzciciela w Nowym Sączu - Porębie Małej",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Zagranicznik 4, 33-300 Nowy Sącz",
+    "website": "https://www.porebamala.pl/",
+    "coordinates": {
+        "lat": 49.569066457982665,
+        "lng": 20.71981698462973
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "16:00",
+                    "end": "17:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

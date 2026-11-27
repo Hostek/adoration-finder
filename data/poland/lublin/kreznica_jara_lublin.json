@@ -1,0 +1,34 @@
+{
+    "id": "kreznica_jara_lublin",
+    "name": "Parafia rzymskokatolicka pw. św. Floriana w Krężnicy Jarej",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Krężnica Jara 315, 20-515 Lublin",
+    "website": "http://parafia-kreznicajara.pl/",
+    "coordinates": {
+        "lat": 51.1502040840778,
+        "lng": 22.46248868621996
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "16:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

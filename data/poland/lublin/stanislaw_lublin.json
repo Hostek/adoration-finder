@@ -1,0 +1,22 @@
+{
+    "id": "stanislaw_lublin",
+    "name": "Parafia św. Stanisława BM w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Zbożowa 75, 20-827 Lublin",
+    "website": "http://stanislaw.lublin.pl/",
+    "coordinates": {
+        "lat": 51.27090860941142,
+        "lng": 22.50593305782898
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

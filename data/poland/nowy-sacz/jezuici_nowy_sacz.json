@@ -1,0 +1,22 @@
+{
+    "id": "jezuici_nowy_sacz",
+    "name": "Sanktuarium Matki Bożej Pocieszenia w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Piotra Skargi 10, 33-300 Nowy Sącz",
+    "website": "https://nowysacz.jezuici.pl/",
+    "coordinates": {
+        "lat": 49.627094803133495,
+        "lng": 20.69200994844731
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

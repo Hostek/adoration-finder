@@ -1,0 +1,22 @@
+{
+    "id": "teresa_lublin",
+    "name": "Parafia św. Teresy od Dzieciątka Jezus w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Krochmalna 47, 20-401 Lublin",
+    "website": "http://teresa.diecezja.lublin.pl/",
+    "coordinates": {
+        "lat": 51.22456649520924,
+        "lng": 22.546180577265293
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

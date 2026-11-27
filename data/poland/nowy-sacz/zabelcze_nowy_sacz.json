@@ -1,0 +1,22 @@
+{
+    "id": "zabelcze_nowy_sacz",
+    "name": "Kościół NMP Częstochowskiej w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Myśliwska 1, 33-300 Nowy Sącz",
+    "website": "https://parafia.zabelcze.pl/",
+    "coordinates": {
+        "lat": 49.64797977875058,
+        "lng": 20.6913652095775
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

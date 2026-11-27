@@ -1,0 +1,51 @@
+{
+    "id": "agnieszka_lublin",
+    "name": "Parafia św. Agnieszki w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Kalinowszczyzna 62, 20-129 Lublin",
+    "website": "http://www.agnieszkakalina.pl/",
+    "coordinates": {
+        "lat": 51.25228494365578,
+        "lng": 22.58833341073753
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                },
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

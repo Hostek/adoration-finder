@@ -1,0 +1,34 @@
+{
+    "id": "zawada_nowy_sacz",
+    "name": "Kościół MB Bolesnej w Nowym Sączu",
+    "city": "Nowy Sącz",
+    "country": "PL",
+    "address": "Kręta 1, 33-300 Nowy Sącz",
+    "website": "https://parafiazawada.pl",
+    "coordinates": {
+        "lat": 49.58178283149607,
+        "lng": 20.726251199973856
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

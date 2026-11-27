@@ -1,0 +1,56 @@
+{
+    "id": "mbnp_lublin",
+    "name": "Parafia NMP Nieustającej Pomocy w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Milenijna 7, 20-884 Lublin",
+    "website": "http://mbnplublin.pl/",
+    "coordinates": {
+        "lat": 51.262787624570834,
+        "lng": 22.55698312814373
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

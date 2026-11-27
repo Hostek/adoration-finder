@@ -1,0 +1,22 @@
+{
+    "id": "lipowa_lublin",
+    "name": "Kościół Rektoralny pw. Wszystkich Świętych w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Lipowa 16, 20-024 Lublin",
+    "website": "http://lipowa.cmentarz.lublin.pl/",
+    "coordinates": {
+        "lat": 51.24334603718276,
+        "lng": 22.550594028869103
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

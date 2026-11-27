@@ -1,0 +1,22 @@
+{
+    "id": "dominikanie_lublin",
+    "name": "Klasztor Ojców Dominikanów w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Złota 9, 20-112 Lublin",
+    "website": "http://www.lublin.dominikanie.pl/",
+    "coordinates": {
+        "lat": 51.247844664622384,
+        "lng": 22.569791409972176
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,34 @@
+{
+    "id": "pobrygidkowski_lublin",
+    "name": "Kościół Wniebowzięcia Najświętszej Maryi Panny Zwycięskiej w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Gabriela Narutowicza 6, 20-400 Lublin",
+    "website": "http://pobrygidkowski.pl/index.php",
+    "coordinates": {
+        "lat": 51.24764342243663,
+        "lng": 22.56504115236254
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,89 @@
+{
+    "id": "jan_kanty_lublin",
+    "name": "Parafia Rzymskokatolicka pw. św. Jana Kantego w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Berylowa 9, 20-400 Lublin",
+    "website": "http://jankanty.lublin.pl/",
+    "coordinates": {
+        "lat": 51.2231397113417,
+        "lng": 22.491854128869118
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:50",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:50",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:50",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:50",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "17:50",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "20:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

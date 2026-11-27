@@ -1,0 +1,123 @@
+{
+    "id": "sercanie_lublin",
+    "name": "Parafia Rzymskokatolicka pw. Dobrego Pasterza",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Radzyńska 3, 20-850 Lublin",
+    "website": "http://sercanielublin.pl/",
+    "coordinates": {
+        "lat": 51.25693393079757,
+        "lng": 22.549958516156504
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                },
+                {
+                    "start": "13:30",
+                    "end": "16:30",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:30",
+                    "end": "12:15",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy Miłosierdzia Bożego",
+                        "en": "Adoration in the Chapel of Divine Mercy"
+                    }
+                }
+            ]
+        }
+    ]
+}

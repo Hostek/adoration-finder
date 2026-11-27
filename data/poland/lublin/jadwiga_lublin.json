@@ -1,0 +1,22 @@
+{
+    "id": "jadwiga_lublin",
+    "name": "Parafia Rzymskokatolicka pw. św. Jadwigi Królowej w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Koncertowa 15, 20-866 Lublin",
+    "website": "http://www.swjadwiga.lublin.pl/",
+    "coordinates": {
+        "lat": 51.26875998594394,
+        "lng": 22.543657366625315
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

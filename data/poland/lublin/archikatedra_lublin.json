@@ -1,0 +1,89 @@
+{
+    "id": "archikatedra_lublin",
+    "name": "Archikatedra św. Jana Chrzciciela i św. Jana Ewangelisty w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Królewska 10, 20-109 Lublin",
+    "website": "http://archikatedra.kuria.lublin.pl/",
+    "coordinates": {
+        "lat": 51.24701013230861,
+        "lng": 22.568706754985676
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "09:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "09:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "09:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "09:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "09:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "09:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

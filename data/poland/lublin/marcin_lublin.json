@@ -1,0 +1,34 @@
+{
+    "id": "marcin_lublin",
+    "name": "Kościół św. Marcina w Lublinie",
+    "city": "Lublin",
+    "country": "PL",
+    "address": "Krężnicka 136, 20-518 Lublin",
+    "website": "http://www.psmlublin.pl/",
+    "coordinates": {
+        "lat": 51.17406976130263,
+        "lng": 22.50897992171628
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": [
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

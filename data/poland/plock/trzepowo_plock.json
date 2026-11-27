@@ -1,0 +1,22 @@
+{
+    "id": "trzepowo_plock",
+    "name": "Kościół Rzymskokatolicki św. Aleksego",
+    "city": "Płock",
+    "country": "PL",
+    "address": "Krzywa 15, 09-402 Płock",
+    "website": "https://parafia.com.pl/plock-trzepowo",
+    "coordinates": {
+        "lat": 52.584347016330895,
+        "lng": 19.723530472026937
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}
