@@ -111,8 +111,32 @@ export default async function ChurchDetailPage({
     const reportUrl = getGithubReportIssueUrl(church, countrySlug, citySlug)
     const githubEditUrl = getGithubEditUrl(countrySlug, citySlug, church.id)
 
+    const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "Church",
+        name: church.name,
+        address: {
+            "@type": "PostalAddress",
+            streetAddress: church.address,
+            addressLocality: church.city,
+            addressCountry: church.country,
+        },
+        geo: {
+            "@type": "GeoCoordinates",
+            latitude: church.coordinates.lat,
+            longitude: church.coordinates.lng,
+        },
+        ...(church.website ? { url: church.website } : {}),
+    }
+
     return (
         <main className="mx-auto max-w-2xl px-4 py-6 sm:py-10 space-y-6">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                    __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+                }}
+            />
             {/* Powrót do miasta */}
             <div>
                 <Link
