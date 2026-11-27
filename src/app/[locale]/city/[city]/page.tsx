@@ -30,10 +30,39 @@ export async function generateMetadata({
 
     const cityName = churches[0].city
     const t = await getTranslations({ locale, namespace: "city" })
+    const common = await getTranslations({ locale, namespace: "common" })
+
+    const title = t("metaTitle", { city: cityName })
+    const description = t("metaDescription", { city: cityName })
+    const ogImage = `/api/og?${new URLSearchParams({
+        title: cityName,
+        subtitle: `${common("churchesCount", { count: churches.length })} · ${description}`,
+        badge: common("appName"),
+    }).toString()}`
 
     return {
-        title: t("metaTitle", { city: cityName }),
-        description: t("metaDescription", { city: cityName }),
+        title,
+        description,
+        alternates: {
+            canonical: `/${locale}/city/${city}`,
+            languages: {
+                pl: `/pl/city/${city}`,
+                en: `/en/city/${city}`,
+            },
+        },
+        openGraph: {
+            type: "website",
+            title,
+            description,
+            url: `/${locale}/city/${city}`,
+            images: [{ url: ogImage, width: 1200, height: 630 }],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title,
+            description,
+            images: [ogImage],
+        },
     }
 }
 
