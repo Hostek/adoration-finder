@@ -30,6 +30,8 @@
         "metaTitle": "Eucharistic Adoration in {city}",
         "metaDescription": "Current Eucharistic Adoration schedules for churches in {city}.",
         "changeCity": "Change city",
+        "resultsCount": "Found: {count}",
+        "clearFilters": "Clear filters",
         "listView": "List",
         "mapView": "Map",
         "filters": {
@@ -38,8 +40,11 @@
             "tomorrow": "Tomorrow",
             "pickDay": "Day",
             "nearMe": "Near me",
+            "nearMeActive": "Sorted by GPS",
             "locating": "Locating...",
-            "searchPlaceholder": "Search church or street..."
+            "searchPlaceholder": "Search church or street...",
+            "geoErrorDenied": "Location permission denied.",
+            "geoErrorUnavailable": "Could not determine your location."
         },
         "status": {
             "activeNow": "Active now",
@@ -55,10 +60,13 @@
         "emptyResults": "No adoration sessions match your current filters."
     },
     "church": {
+        "backToCity": "Back to {city}",
         "scheduleTitle": "Adoration Schedule",
         "todayBadge": "Today",
         "perpetualTitle": "Perpetual Adoration (24/7)",
         "perpetualDescription": "The Blessed Sacrament is exposed continuously all day, every day.",
+        "continuesPastMidnight": "continues past midnight",
+        "continuedFromMidnight": "continued from midnight",
         "navigate": "Directions",
         "website": "Parish website",
         "noAdorationDay": "No adoration scheduled",
