@@ -1,0 +1,42 @@
+name: "Zgłoś zmianę lub remont / Report schedule update or closure"
+description: "Zgłoś nowe godziny adoracji, błąd w danych albo tymczasowe zawieszenie (np. remont)."
+title: "[Aktualizacja] "
+labels: ["data-update"]
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Dziękujemy za pomoc w utrzymaniu aktualnych godzin! / Thank you for helping keep schedules accurate!
+    - type: input
+      id: church_name
+      attributes:
+          label: "Nazwa kościoła i miasto / Church name & city"
+          placeholder: "np. Parafia św. Józefa, Lublin"
+      validations:
+          required: true
+    - type: dropdown
+      id: change_type
+      attributes:
+          label: "Rodzaj zgłoszenia / Type of update"
+          options:
+              - "Zmiana godzin adoracji / Schedule change"
+              - "Tymczasowe odwołanie (np. remont) / Temporary suspension"
+              - "Dodanie godzin (brakowało danych) / Add missing hours"
+              - "Błędny adres, strona lub lokalizacja na mapie / Wrong address or coordinates"
+              - "Wznowienie po przerwie / Adoration resumed"
+      validations:
+          required: true
+    - type: textarea
+      id: details
+      attributes:
+          label: "Szczegóły / Details"
+          description: "Podaj dokładne dni i godziny (np. Pon–Pt 08:00–18:00, I piątek 19:00–21:00) lub informację o remoncie."
+          placeholder: "np. Od 1 grudnia adoracja odbywa się tylko w czwartki 17:00–18:00."
+      validations:
+          required: true
+    - type: input
+      id: source
+      attributes:
+          label: "Źródło informacji / Source (opcjonalnie)"
+          description: "Link do strony parafii, Facebooka lub informacja z ogłoszeń parafialnych."
+          placeholder: "https://..."
