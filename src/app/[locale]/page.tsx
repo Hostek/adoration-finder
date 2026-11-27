@@ -1,7 +1,7 @@
 import { MapPin } from "lucide-react"
 import { getTranslations } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
-import { getCities } from "@/lib/schemas/churches"
+import { getCities } from "@/lib/data/churches"
 
 export default async function HomePage({
     params,
