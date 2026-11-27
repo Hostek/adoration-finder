@@ -8,7 +8,7 @@ export async function Footer() {
             <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-4 text-center text-xs text-zinc-500 sm:flex-row sm:text-left">
                 <p>{t("communityNote")}</p>
                 <a
-                    href="https://github.com/Hostek/ZnajdzAdoracje"
+                    href="https://github.com/Hostek/adoration-finder"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-zinc-400 transition-colors hover:text-amber-300"
