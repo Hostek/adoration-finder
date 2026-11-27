@@ -30,6 +30,8 @@
         "metaTitle": "Adoracja Najświętszego Sakramentu – {city}",
         "metaDescription": "Aktualne godziny adoracji w kościołach w mieście {city}.",
         "changeCity": "Zmień miasto",
+        "resultsCount": "Znaleziono: {count}",
+        "clearFilters": "Wyczyść filtry",
         "listView": "Lista",
         "mapView": "Mapa",
         "filters": {
@@ -38,8 +40,11 @@
             "tomorrow": "Jutro",
             "pickDay": "Dzień",
             "nearMe": "Najbliżej",
+            "nearMeActive": "Sortowanie GPS",
             "locating": "Szukam GPS...",
-            "searchPlaceholder": "Szukaj kościoła lub ulicy..."
+            "searchPlaceholder": "Szukaj kościoła lub ulicy...",
+            "geoErrorDenied": "Brak zgody na lokalizację GPS.",
+            "geoErrorUnavailable": "Nie udało się pobrać lokalizacji."
         },
         "status": {
             "activeNow": "Trwa teraz",
@@ -55,10 +60,13 @@
         "emptyResults": "Brak pasujących adoracji dla wybranych filtrów."
     },
     "church": {
+        "backToCity": "Wróć: {city}",
         "scheduleTitle": "Plan adoracji",
         "todayBadge": "Dzisiaj",
         "perpetualTitle": "Adoracja wieczysta (24/7)",
         "perpetualDescription": "Najświętszy Sakrament jest wystawiony całodobowo przez cały tydzień.",
+        "continuesPastMidnight": "trwa po północy",
+        "continuedFromMidnight": "ciąg dalszy od północy",
         "navigate": "Nawiguj",
         "website": "Strona parafii",
         "noAdorationDay": "Brak zaplanowanej adoracji",
