@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+    - name: Jak dodać kościół krok po kroku / How to add a church (PL / EN)
+      url: https://github.com/Hostek/adoration-finder/blob/main/CONTRIBUTING.md
+      about: Poradnik dodawania nowych kościołów i miast przez GitHuba / Guide for adding parishes
