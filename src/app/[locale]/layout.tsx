@@ -7,6 +7,7 @@ import { routing } from "@/i18n/routing"
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
 import "../globals.css"
+import { getSiteUrl } from "@/lib/site"
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -33,9 +34,39 @@ export async function generateMetadata({
     }
 
     const t = await getTranslations({ locale, namespace: "home" })
+    const common = await getTranslations({ locale, namespace: "common" })
+
+    const ogImage = `/api/og?${new URLSearchParams({
+        title: t("heroTitle"),
+        subtitle: t("heroSubtitle"),
+        badge: common("appName"),
+    }).toString()}`
+
     return {
+        metadataBase: new URL(getSiteUrl()),
         title: t("metaTitle"),
         description: t("metaDescription"),
+        alternates: {
+            canonical: `/${locale}`,
+            languages: {
+                pl: "/pl",
+                en: "/en",
+            },
+        },
+        openGraph: {
+            type: "website",
+            siteName: common("appName"),
+            locale: locale === "pl" ? "pl_PL" : "en_US",
+            title: t("metaTitle"),
+            description: t("metaDescription"),
+            images: [{ url: ogImage, width: 1200, height: 630 }],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title: t("metaTitle"),
+            description: t("metaDescription"),
+            images: [ogImage],
+        },
     }
 }
 
