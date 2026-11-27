@@ -1,0 +1,105 @@
+{
+    "common": {
+        "appName": "Znajdź Adorację",
+        "tagline": "Znajdź chwilę ciszy przed Najświętszym Sakramentem",
+        "languageLabel": "Zmień język",
+        "backHome": "Wróć na stronę główną",
+        "churchesCount": "{count} kościołów"
+    },
+    "home": {
+        "metaTitle": "Znajdź Adorację – Godziny Adoracji Najświętszego Sakramentu",
+        "metaDescription": "Sprawdź aktualne godziny adoracji Najświętszego Sakramentu w polskich miastach. Zobacz, gdzie adoracja trwa właśnie teraz.",
+        "heroTitle": "Znajdź Adorację",
+        "heroSubtitle": "Sprawdź, gdzie właśnie teraz lub dzisiaj trwa adoracja Najświętszego Sakramentu.",
+        "searchLabel": "Wybierz miasto",
+        "searchPlaceholder": "Wpisz nazwę miasta...",
+        "noCitiesFound": "Nie znaleziono takiego miasta",
+        "availableCities": "Dostępne miasta",
+        "nearMeCta": "Najbliżej mnie"
+    },
+    "city": {
+        "metaTitle": "Adoracja Najświętszego Sakramentu – {city}",
+        "metaDescription": "Aktualne godziny adoracji w kościołach w mieście {city}.",
+        "changeCity": "Zmień miasto",
+        "listView": "Lista",
+        "mapView": "Mapa",
+        "filters": {
+            "now": "Teraz",
+            "today": "Dzisiaj",
+            "tomorrow": "Jutro",
+            "pickDay": "Dzień",
+            "nearMe": "Najbliżej",
+            "locating": "Szukam GPS...",
+            "searchPlaceholder": "Szukaj kościoła lub ulicy..."
+        },
+        "status": {
+            "activeNow": "Trwa teraz",
+            "until": "do {time}",
+            "startsIn": "Za {minutes} min",
+            "startsAt": "Od {time}",
+            "endedToday": "Zakończona na dziś",
+            "perpetual": "Całodobowa 24/7",
+            "suspended": "Tymczasowo odwołana"
+        },
+        "unverifiedTitle": "Kościoły bez potwierdzonych godzin ({count})",
+        "unverifiedHint": "Znasz godziny adoracji w którymś z tych miejsc? Pomóż uzupełnić dane.",
+        "emptyResults": "Brak pasujących adoracji dla wybranych filtrów."
+    },
+    "church": {
+        "scheduleTitle": "Plan adoracji",
+        "todayBadge": "Dzisiaj",
+        "perpetualTitle": "Adoracja wieczysta (24/7)",
+        "perpetualDescription": "Najświętszy Sakrament jest wystawiony całodobowo przez cały tydzień.",
+        "navigate": "Nawiguj",
+        "website": "Strona parafii",
+        "noAdorationDay": "Brak zaplanowanej adoracji",
+        "unverifiedBanner": "Dla tego kościoła nie mamy jeszcze potwierdzonych godzin adoracji.",
+        "lastVerified": "Ostatnia weryfikacja: {date}",
+        "notVerifiedYet": "Dane wymagają potwierdzenia przez społeczność",
+        "reportChange": "Zgłoś zmianę / remont",
+        "editOnGithub": "Edytuj JSON na GitHubie",
+        "availability": {
+            "suspendedTitle": "Adoracja tymczasowo odwołana",
+            "limitedTitle": "Ograniczona dostępność adoracji",
+            "until": "Przewidywany powrót: {date}"
+        },
+        "recurrence": {
+            "weekly": "Co tydzień",
+            "first_of_month": "1. w miesiącu",
+            "second_of_month": "2. w miesiącu",
+            "third_of_month": "3. w miesiącu",
+            "fourth_of_month": "4. w miesiącu"
+        },
+        "conditions": {
+            "only_lent": "Tylko w Wielkim Poście",
+            "exclude_lent": "Nie ma w Wielkim Poście",
+            "exclude_holidays": "Nie ma w wakacje"
+        }
+    },
+    "days": {
+        "monday": "Poniedziałek",
+        "tuesday": "Wtorek",
+        "wednesday": "Środa",
+        "thursday": "Czwartek",
+        "friday": "Piątek",
+        "saturday": "Sobota",
+        "sunday": "Niedziela",
+        "short": {
+            "monday": "Pn",
+            "tuesday": "Wt",
+            "wednesday": "Śr",
+            "thursday": "Cz",
+            "friday": "Pt",
+            "saturday": "Sb",
+            "sunday": "Nd"
+        }
+    },
+    "notFound": {
+        "title": "Nie znaleziono strony",
+        "description": "Wygląda na to, że taki adres nie istnieje lub został przeniesiony."
+    },
+    "footer": {
+        "communityNote": "Dane tworzone wspólnie przez społeczność.",
+        "contribute": "Pomóż aktualizować godziny"
+    }
+}

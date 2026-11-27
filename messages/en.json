@@ -1,0 +1,105 @@
+{
+    "common": {
+        "appName": "Adoration Finder",
+        "tagline": "Find a quiet moment before the Blessed Sacrament",
+        "languageLabel": "Switch language",
+        "backHome": "Back to home",
+        "churchesCount": "{count} churches"
+    },
+    "home": {
+        "metaTitle": "Adoration Finder – Eucharistic Adoration Schedules",
+        "metaDescription": "Discover Eucharistic Adoration hours in Polish cities. See where adoration is happening right now.",
+        "heroTitle": "Adoration Finder",
+        "heroSubtitle": "See where Eucharistic Adoration is happening right now or today.",
+        "searchLabel": "Choose a city",
+        "searchPlaceholder": "Type a city name...",
+        "noCitiesFound": "No matching city found",
+        "availableCities": "Available cities",
+        "nearMeCta": "Near me"
+    },
+    "city": {
+        "metaTitle": "Eucharistic Adoration in {city}",
+        "metaDescription": "Current Eucharistic Adoration schedules for churches in {city}.",
+        "changeCity": "Change city",
+        "listView": "List",
+        "mapView": "Map",
+        "filters": {
+            "now": "Now",
+            "today": "Today",
+            "tomorrow": "Tomorrow",
+            "pickDay": "Day",
+            "nearMe": "Near me",
+            "locating": "Locating...",
+            "searchPlaceholder": "Search church or street..."
+        },
+        "status": {
+            "activeNow": "Active now",
+            "until": "until {time}",
+            "startsIn": "In {minutes} min",
+            "startsAt": "From {time}",
+            "endedToday": "Ended for today",
+            "perpetual": "Perpetual 24/7",
+            "suspended": "Temporarily suspended"
+        },
+        "unverifiedTitle": "Churches without confirmed hours ({count})",
+        "unverifiedHint": "Know the adoration schedule here? Help us keep this parish up to date.",
+        "emptyResults": "No adoration sessions match your current filters."
+    },
+    "church": {
+        "scheduleTitle": "Adoration Schedule",
+        "todayBadge": "Today",
+        "perpetualTitle": "Perpetual Adoration (24/7)",
+        "perpetualDescription": "The Blessed Sacrament is exposed continuously all day, every day.",
+        "navigate": "Directions",
+        "website": "Parish website",
+        "noAdorationDay": "No adoration scheduled",
+        "unverifiedBanner": "We do not have confirmed adoration hours for this church yet.",
+        "lastVerified": "Last verified: {date}",
+        "notVerifiedYet": "Needs community verification",
+        "reportChange": "Report update / closure",
+        "editOnGithub": "Edit JSON on GitHub",
+        "availability": {
+            "suspendedTitle": "Adoration temporarily suspended",
+            "limitedTitle": "Limited adoration availability",
+            "until": "Expected to resume: {date}"
+        },
+        "recurrence": {
+            "weekly": "Weekly",
+            "first_of_month": "1st of the month",
+            "second_of_month": "2nd of the month",
+            "third_of_month": "3rd of the month",
+            "fourth_of_month": "4th of the month"
+        },
+        "conditions": {
+            "only_lent": "Only during Lent",
+            "exclude_lent": "Suspended during Lent",
+            "exclude_holidays": "Suspended during summer holidays"
+        }
+    },
+    "days": {
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday",
+        "short": {
+            "monday": "Mon",
+            "tuesday": "Tue",
+            "wednesday": "Wed",
+            "thursday": "Thu",
+            "friday": "Fri",
+            "saturday": "Sat",
+            "sunday": "Sun"
+        }
+    },
+    "notFound": {
+        "title": "Page not found",
+        "description": "The page you are looking for does not exist or has moved."
+    },
+    "footer": {
+        "communityNote": "Maintained together by the community.",
+        "contribute": "Help update schedules"
+    }
+}
