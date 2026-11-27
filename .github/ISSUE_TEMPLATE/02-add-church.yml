@@ -1,0 +1,47 @@
+name: "Dodaj nowy kościół / Add a new church"
+description: "Zgłoś kościół lub miasto, którego jeszcze nie ma w bazie."
+title: "[Nowy kościół] "
+labels: ["new-church"]
+body:
+    - type: input
+      id: name
+      attributes:
+          label: "Pełna nazwa parafii / kościoła (Full name)"
+          placeholder: "np. Parafia św. Stanisława BM w Warszawie"
+      validations:
+          required: true
+    - type: input
+      id: city
+      attributes:
+          label: "Miasto / City"
+          placeholder: "np. Warszawa"
+      validations:
+          required: true
+    - type: input
+      id: address
+      attributes:
+          label: "Adres / Address"
+          placeholder: "np. ul. Przykładowa 10, 00-001 Warszawa"
+      validations:
+          required: true
+    - type: input
+      id: website
+      attributes:
+          label: "Strona internetowa / Parish website (opcjonalnie)"
+          placeholder: "https://..."
+    - type: input
+      id: coordinates
+      attributes:
+          label: "Współrzędne z Google Maps / Coordinates (opcjonalnie)"
+          description: "Prawy klik na kościół w Google Maps -> kliknij współrzędne, aby skopiować."
+          placeholder: "52.2297, 21.0122"
+    - type: textarea
+      id: schedule
+      attributes:
+          label: "Godziny adoracji / Adoration hours"
+          description: "Napisz w jakie dni i w jakich godzinach trwa adoracja (oraz ewentualne wyjątki, np. I piątek, tylko w Wielkim Poście, konkretna kaplica)."
+          placeholder: |
+              Poniedziałek–Piątek: 08:00–18:00 (kaplica boczna)
+              I czwartek miesiąca: 18:30–20:00
+      validations:
+          required: true
