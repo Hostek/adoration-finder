@@ -4,7 +4,9 @@
         "tagline": "Find a quiet moment before the Blessed Sacrament",
         "languageLabel": "Switch language",
         "backHome": "Back to home",
-        "churchesCount": "{count} churches"
+        "churchesCount": "{count} churches",
+        "kmAway": "{distance} km",
+        "mAway": "{distance} m"
     },
     "home": {
         "metaTitle": "Adoration Finder – Eucharistic Adoration Schedules",
@@ -12,10 +14,17 @@
         "heroTitle": "Adoration Finder",
         "heroSubtitle": "See where Eucharistic Adoration is happening right now or today.",
         "searchLabel": "Choose a city",
-        "searchPlaceholder": "Type a city name...",
+        "searchPlaceholder": "Type a city name (e.g. Lublin, Płock)...",
         "noCitiesFound": "No matching city found",
         "availableCities": "Available cities",
-        "nearMeCta": "Near me"
+        "confirmedCount": "{count} with schedule",
+        "nearMeCta": "Find near me",
+        "nearMeLocating": "Locating...",
+        "nearMeTitle": "Nearest churches",
+        "nearMeUnsupported": "Geolocation is not supported by your browser.",
+        "nearMeDenied": "Location permission denied. Enable GPS or pick a city below.",
+        "nearMeUnavailable": "Could not determine your location.",
+        "unverifiedShort": "Hours unverified"
     },
     "city": {
         "metaTitle": "Eucharistic Adoration in {city}",

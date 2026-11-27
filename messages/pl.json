@@ -4,7 +4,9 @@
         "tagline": "Znajdź chwilę ciszy przed Najświętszym Sakramentem",
         "languageLabel": "Zmień język",
         "backHome": "Wróć na stronę główną",
-        "churchesCount": "{count} kościołów"
+        "churchesCount": "{count} kościołów",
+        "kmAway": "{distance} km",
+        "mAway": "{distance} m"
     },
     "home": {
         "metaTitle": "Znajdź Adorację – Godziny Adoracji Najświętszego Sakramentu",
@@ -12,10 +14,17 @@
         "heroTitle": "Znajdź Adorację",
         "heroSubtitle": "Sprawdź, gdzie właśnie teraz lub dzisiaj trwa adoracja Najświętszego Sakramentu.",
         "searchLabel": "Wybierz miasto",
-        "searchPlaceholder": "Wpisz nazwę miasta...",
+        "searchPlaceholder": "Wpisz nazwę miasta (np. Lublin, Płock)...",
         "noCitiesFound": "Nie znaleziono takiego miasta",
         "availableCities": "Dostępne miasta",
-        "nearMeCta": "Najbliżej mnie"
+        "confirmedCount": "{count} z potwierdzonym planem",
+        "nearMeCta": "Znajdź najbliżej mnie",
+        "nearMeLocating": "Pobieram lokalizację...",
+        "nearMeTitle": "Najbliższe kościoły",
+        "nearMeUnsupported": "Twoja przeglądarka nie obsługuje geolokalizacji.",
+        "nearMeDenied": "Brak zgody na lokalizację. Włącz GPS lub wybierz miasto poniżej.",
+        "nearMeUnavailable": "Nie udało się ustalić Twojej lokalizacji.",
+        "unverifiedShort": "Brak potwierdzonych godzin"
     },
     "city": {
         "metaTitle": "Adoracja Najświętszego Sakramentu – {city}",
