@@ -1,0 +1,22 @@
+{
+    "id": "grebocin_torun",
+    "name": "Kościół Rzymskokatolicki pw. św. Teresy od Dzieciątka Jezus",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Dworcowa 1, 87-162 Grębocin",
+    "website": "https://parafiagrebocin.pl/",
+    "coordinates": {
+        "lat": 53.05762238331652,
+        "lng": 18.714898871163616
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

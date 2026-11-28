@@ -1,0 +1,22 @@
+{
+    "id": "katarzyna_torun",
+    "name": "Kościół św. Katarzyny w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Pl. Św. Katarzyny 14, 87-100 Toruń",
+    "website": "https://garnizonowytorun.pl/",
+    "coordinates": {
+        "lat": 53.0130558766337,
+        "lng": 18.613198499465728
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

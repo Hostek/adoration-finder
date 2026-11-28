@@ -1,0 +1,100 @@
+{
+    "id": "antoni_torun",
+    "name": "Kościół Rzymskokatolicki pw. św. Antoniego w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Świętego Antoniego 4, 87-100 Toruń",
+    "website": "http://antoni-torun.pl/",
+    "coordinates": {
+        "lat": 53.04087153588939,
+        "lng": 18.580240887549717
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "id": "chrystus_krol_torun",
+    "name": "Kościół Parafii pw. Chrystusa Króla",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Bażyńskich 19, 87-100 Toruń",
+    "website": "http://www.chrystuskrol.diecezja.torun.pl/index.php",
+    "coordinates": {
+        "lat": 53.022089703411964,
+        "lng": 18.617567101868772
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

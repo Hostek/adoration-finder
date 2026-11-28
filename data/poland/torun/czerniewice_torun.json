@@ -1,0 +1,22 @@
+{
+    "id": "czerniewice_torun",
+    "name": "Parafia pw. Matki Bożej Łaskawej",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Włocławska 256, 87-100 Toruń",
+    "website": "https://www.parafiaczerniewice.pl/",
+    "coordinates": {
+        "lat": 52.97517656975698,
+        "lng": 18.684248099999998
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

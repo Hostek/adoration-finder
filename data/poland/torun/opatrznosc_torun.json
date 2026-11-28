@@ -1,0 +1,56 @@
+{
+    "id": "opatrznosc_torun",
+    "name": "Kościół Rzymskokatolicki pw. Opatrzności Bożej",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Okólna 178, 87-100 Toruń",
+    "website": "http://www.parafiarudak.com.pl/",
+    "coordinates": {
+        "lat": 53.00000102454385,
+        "lng": 18.64084124835366
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "16:00",
+                    "end": "17:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "16:00",
+                    "end": "17:30",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "16:00",
+                    "end": "17:30",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

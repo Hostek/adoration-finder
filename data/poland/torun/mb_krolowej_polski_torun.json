@@ -1,0 +1,128 @@
+{
+    "id": "mb_krolowej_polski_torun",
+    "name": "Kościół pw. Matki Bożej Królowej Polski",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Ludwika Rydygiera 21, 87-100 Toruń",
+    "website": "http://www.polski-krolowa.pl/",
+    "coordinates": {
+        "lat": 53.02852449775436,
+        "lng": 18.652409530970285
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "07:00",
+                    "end": "17:45",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W Kaplicy Adoracji",
+                        "en": "In the Adoration Chapel"
+                    }
+                }
+            ]
+        }
+    ]
+}

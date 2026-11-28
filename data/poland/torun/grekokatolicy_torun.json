@@ -1,0 +1,22 @@
+{
+    "id": "grekokatolicy_torun",
+    "name": "Parafia greckokatolicka w Toruniu pw. bł. Iwana Ziatyka",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Generała Józefa Sowińskiego 9A, 87-100 Toruń",
+    "website": "https://pl-pl.facebook.com/grekokatolicywtoruniu/",
+    "coordinates": {
+        "lat": 53.01276698229885,
+        "lng": 18.625094128836388
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "none",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": []
+}

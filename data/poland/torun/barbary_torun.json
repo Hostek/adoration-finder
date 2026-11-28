@@ -1,0 +1,22 @@
+{
+    "id": "barbary_torun",
+    "name": "Kaplica św. Barbary w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Przysiecka, 87-120 Toruń",
+    "website": "http://antoni-torun.pl/",
+    "coordinates": {
+        "lat": 53.05388195952084,
+        "lng": 18.54106114258979
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

@@ -1,0 +1,22 @@
+{
+    "id": "cialo_i_krew_torun",
+    "name": "Parafia Najświętszego Ciała i Krwi Chrystusa w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Tymona Niesiołowskiego 21, 87-100 Toruń",
+    "website": "https://ncikchrystusa.diecezja.torun.pl/",
+    "coordinates": {
+        "lat": 53.03138627910725,
+        "lng": 18.67233935219657
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

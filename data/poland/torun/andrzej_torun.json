@@ -1,0 +1,134 @@
+{
+    "id": "andrzej_torun",
+    "name": "Parafia św. Andrzeja Apostoła w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Grasera 5, 87-100 Toruń",
+    "website": "http://andrzej-torun.pl/",
+    "coordinates": {
+        "lat": 53.050261924625694,
+        "lng": 18.6023288711603
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                },
+                {
+                    "start": "18:30",
+                    "end": "23:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "08:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "14:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W kaplicy parafialnej",
+                        "en": "In the parish chapel"
+                    }
+                }
+            ]
+        }
+    ]
+}

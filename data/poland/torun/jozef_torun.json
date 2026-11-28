@@ -1,0 +1,45 @@
+{
+    "id": "jozef_torun",
+    "name": "Kościół Rzymskokatolicki pw. św. Józefa – Sanktuarium MBNP",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Świętego Józefa 23/35, 87-100 Toruń",
+    "website": "http://www.jozeftorun.pl/",
+    "coordinates": {
+        "lat": 53.024506485419344,
+        "lng": 18.58355909777537
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "19:30",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:30",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

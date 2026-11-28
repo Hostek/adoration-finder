@@ -1,0 +1,45 @@
+{
+    "id": "katedra_torun",
+    "name": "Katedra św. Jana Chrzciciela i Jana Ewangelisty w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Mikołaja Kopernika 6, 87-100 Toruń",
+    "website": "https://katedrajanow.pl/",
+    "coordinates": {
+        "lat": 53.00942238309416,
+        "lng": 18.606126201865123
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "18:30",
+                    "end": "19:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

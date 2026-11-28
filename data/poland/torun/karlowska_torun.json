@@ -1,0 +1,48 @@
+{
+    "id": "karlowska_torun",
+    "name": "Parafia rzymskokatolicka pw. bł. Marii Karłowskiej",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Konstytucji 3-go Maja 52-60, 87-100 Toruń",
+    "website": "http://www.parafia-karlowska.pl/",
+    "coordinates": {
+        "lat": 53.02354296687208,
+        "lng": 18.697365955814846
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W okresie zimowym",
+                        "en": "During winter season"
+                    }
+                },
+                {
+                    "start": "18:30",
+                    "end": "19:30",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "W okresie letnim",
+                        "en": "During summer season"
+                    }
+                }
+            ]
+        }
+    ]
+}

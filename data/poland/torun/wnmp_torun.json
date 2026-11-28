@@ -1,0 +1,45 @@
+{
+    "id": "wnmp_torun",
+    "name": "Kościół Rzymskokatolicki pw. Wniebowzięcia NMP i bł. ks. Stefana Wincentego Frelichowskiego",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Panny Marii 2, 87-100 Toruń",
+    "website": "http://parafia-wnmp.pl/",
+    "coordinates": {
+        "lat": 53.01095734158391,
+        "lng": 18.603156288454684
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

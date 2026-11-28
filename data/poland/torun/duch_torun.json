@@ -1,0 +1,128 @@
+{
+    "id": "duch_torun",
+    "name": "Kościół akademicki św. Ducha w Toruniu (Jezuici)",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Piekary 24, 87-100 Toruń",
+    "website": "http://torun.jezuici.pl/",
+    "coordinates": {
+        "lat": 53.01014726112571,
+        "lng": 18.603154486246655
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "08:30",
+                    "end": "19:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Adoracja w kaplicy",
+                        "en": "Adoration in the chapel"
+                    }
+                }
+            ]
+        }
+    ]
+}

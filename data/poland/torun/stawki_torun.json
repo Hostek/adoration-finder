@@ -1,0 +1,34 @@
+{
+    "id": "stawki_torun",
+    "name": "Parafia rzymskokatolicka Niepokalanego Poczęcia NMP",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Generała Józefa Hallera 104/114, 87-100 Toruń",
+    "website": "https://parafia-stawki.pl/",
+    "coordinates": {
+        "lat": 52.994762983446265,
+        "lng": 18.619264084653558
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "17:00",
+                    "end": "18:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

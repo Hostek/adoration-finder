@@ -1,0 +1,22 @@
+{
+    "id": "kaszczorek_torun",
+    "name": "Kościół Rzymskokatolicki pw. Podwyższenia Krzyża Świętego",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Wieżowa 10, 87-100 Toruń",
+    "website": "https://www.parafiakaszczorek.pl/",
+    "coordinates": {
+        "lat": 53.01624076414086,
+        "lng": 18.683333999995913
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

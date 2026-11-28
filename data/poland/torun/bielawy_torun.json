@@ -1,0 +1,62 @@
+{
+    "id": "bielawy_torun",
+    "name": "Parafia Matki Bożej Nieustającej Pomocy w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Szczecińska 38, 87-100 Toruń",
+    "website": "http://www.parafiabielawy.pl/",
+    "coordinates": {
+        "lat": 53.03513167423509,
+        "lng": 18.70139017116133
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "available",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:15",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "15:00",
+                    "end": "17:00",
+                    "recurrence": "weekly",
+                    "conditions": []
+                },
+                {
+                    "start": "17:30",
+                    "end": "21:00",
+                    "recurrence": "second_of_month",
+                    "conditions": []
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "17:30",
+                    "end": "18:00",
+                    "recurrence": "first_of_month",
+                    "conditions": []
+                }
+            ]
+        }
+    ]
+}

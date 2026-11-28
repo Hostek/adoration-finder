@@ -1,0 +1,22 @@
+{
+    "id": "fsspx_torun",
+    "name": "Rzymskokatolicka Kaplica pw. św. Jana Marii Vianneya [FSSPX]",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Juliana Fałata 35, 87-100 Toruń",
+    "website": "https://www.piusx.org.pl/kaplice/torun#porzadek-nabozenstw",
+    "coordinates": {
+        "lat": 53.014854818171756,
+        "lng": 18.57009198465445
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

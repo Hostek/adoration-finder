@@ -1,0 +1,22 @@
+{
+    "id": "frelichowski_torun",
+    "name": "Kościół Rzymskokatolicki pw. bł. ks. Stefana Wincentego Frelichowskiego",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Szubińska 15, 87-100 Toruń",
+    "website": "https://www.parafia-frelichowski.pl/index.php?lang=pl",
+    "coordinates": {
+        "lat": 52.9760815403086,
+        "lng": 18.56263725313589
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}

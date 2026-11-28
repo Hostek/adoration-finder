@@ -1,0 +1,22 @@
+{
+    "id": "gwiazda_ewangelizacji_torun",
+    "name": "Kościół NMP Gwiazdy Nowej Ewangelizacji i św. Jana Pawła II w Toruniu",
+    "city": "Toruń",
+    "country": "PL",
+    "address": "Droga Starotoruńska 1, 87-100 Toruń",
+    "website": "https://www.radiomaryja.pl/sanktuarium/msze/",
+    "coordinates": {
+        "lat": 53.01799867752261,
+        "lng": 18.518657904391187
+    },
+    "timezone": "Europe/Warsaw",
+    "schedule_status": "unverified",
+    "availability": {
+        "status": "active",
+        "reason": null,
+        "note": null,
+        "until": null
+    },
+    "last_verified_at": null,
+    "schedule": []
+}
