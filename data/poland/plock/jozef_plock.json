@@ -10,13 +10,119 @@
         "lng": 19.717127700131872
     },
     "timezone": "Europe/Warsaw",
-    "schedule_status": "unverified",
+    "schedule_status": "available",
     "availability": {
         "status": "active",
         "reason": null,
         "note": null,
         "until": null
     },
-    "last_verified_at": null,
-    "schedule": []
+    "last_verified_at": "2026-11-28",
+    "schedule": [
+        {
+            "day": "monday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "tuesday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "wednesday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "thursday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "friday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "saturday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        },
+        {
+            "day": "sunday",
+            "sessions": [
+                {
+                    "start": "00:00",
+                    "end": "24:00",
+                    "recurrence": "weekly",
+                    "conditions": [],
+                    "location_note": {
+                        "pl": "Kaplica Wieczystej Adoracji pw. św. Józefa",
+                        "en": "Chapel of Perpetual Adoration of St. Joseph"
+                    }
+                }
+            ]
+        }
+    ]
 }
